@@ -1,205 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#eee5d9">
-<title>Hud Anaqi | Contact</title>
+<meta name="theme-color" content="#f5f6fa">
+<title>Parents Contact</title>
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 30px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: #493729;
-  background-color: #eee5d9;
-  background-image:
-    radial-gradient(ellipse at 10% 10%, #fffaf2 0%, transparent 40%),
-    radial-gradient(ellipse at 90% 90%, #d9c8b5 0%, transparent 40%),
-    linear-gradient(125deg, transparent 40%, rgba(153,125,96,.13) 40.2%, transparent 41%),
-    linear-gradient(35deg, transparent 65%, rgba(153,125,96,.12) 65.2%, transparent 66%);
-}
-
-.container {
-  width: 100%;
-  max-width: 430px;
-  padding: 48px 24px 32px;
-  border-radius: 30px;
-  background: rgba(255,252,247,.58);
-  border: 1px solid rgba(255,255,255,.85);
-  box-shadow: 0 20px 60px rgba(91,69,46,.12);
-  backdrop-filter: blur(10px);
-}
-
-header {
-  text-align: center;
-  margin-bottom: 42px;
-}
-
-h1 {
-  margin: 0;
-  font-size: clamp(55px, 14vw, 68px);
-  line-height: .92;
-  letter-spacing: -3px;
-  font-weight: 800;
-  color: #493729;
-}
-
-h1 span { display: block; }
-
-.subtitle {
-  margin-top: 22px;
-  color: #897661;
-  font-size: 14px;
-  letter-spacing: .2px;
-}
-
-.divider {
-  width: 55px;
-  height: 2px;
-  margin: 25px auto 0;
-  background: #ad9275;
-  border-radius: 5px;
-}
-
-.section-title {
-  margin: 0 0 14px 5px;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: #a28a72;
-  text-transform: uppercase;
-}
-
-.contacts {
-  display: grid;
-  gap: 14px;
-}
-
-.contact {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  min-height: 100px;
-  padding: 18px;
-  border-radius: 23px;
-  text-decoration: none;
-  color: #493729;
-  background: rgba(255,253,249,.9);
-  border: 1px solid white;
-  box-shadow: 0 8px 24px rgba(91,69,46,.08);
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-
-.contact:active { transform: scale(.98); }
-
-.avatar {
-  width: 58px;
-  height: 58px;
-  flex: 0 0 58px;
-  display: grid;
-  place-items: center;
-  border-radius: 18px;
-  background: #e9dccb;
-  color: #72583e;
-}
-
-.avatar svg {
-  width: 27px;
-  height: 27px;
-}
-
-.details { flex: 1; }
-
-.name {
-  display: block;
-  font-size: 23px;
-  font-weight: 750;
-  letter-spacing: -.5px;
-}
-
-.hint {
-  display: block;
-  margin-top: 5px;
-  color: #927e69;
-  font-size: 12px;
-}
-
-.arrow {
-  font-size: 25px;
-  color: #94785c;
-}
-
-footer {
-  margin-top: 32px;
-  text-align: center;
-  color: #a28b74;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-
-@media (hover:hover) {
-  .contact:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 13px 28px rgba(91,69,46,.13);
-  }
-}
+  :root { color-scheme: light; --ink:#20232b; --muted:#777d8b; --line:rgba(38,43,57,.09); }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; padding:28px 18px;
+    display:flex; align-items:center; justify-content:center;
+    background:
+      radial-gradient(ellipse at 15% 10%, rgba(180,205,255,.38), transparent 38%),
+      radial-gradient(ellipse at 90% 85%, rgba(222,205,255,.34), transparent 40%),
+      #f5f6fa;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;
+    color:var(--ink);
+  }
+  .wrap { width:100%; max-width:390px; }
+  .panel {
+    background:rgba(255,255,255,.78); backdrop-filter:blur(22px);
+    -webkit-backdrop-filter:blur(22px); border:1px solid rgba(255,255,255,.9);
+    border-radius:30px; padding:30px 22px 22px;
+    box-shadow:0 22px 70px rgba(42,52,80,.12);
+  }
+  .top { text-align:center; margin-bottom:27px; }
+  .symbol {
+    width:76px;height:76px;margin:0 auto 17px;border-radius:24px;
+    display:grid;place-items:center;font-size:34px;
+    background:linear-gradient(145deg,#eaf1ff,#f3edff);
+    box-shadow:inset 0 1px 0 #fff,0 8px 20px rgba(92,111,160,.10);
+  }
+  h1 { font-size:27px; letter-spacing:-.7px; margin:0 0 7px; font-weight:750; }
+  .sub { margin:0;color:var(--muted);font-size:14px;line-height:1.5; }
+  .choices { display:grid; gap:12px; }
+  .contact {
+    display:flex;align-items:center;gap:14px;padding:15px;
+    background:rgba(255,255,255,.88);border:1px solid var(--line);
+    border-radius:20px;text-decoration:none;color:inherit;
+    box-shadow:0 4px 14px rgba(35,42,60,.035);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .contact:active { transform:scale(.985); }
+  .avatar {
+    width:54px;height:54px;flex:0 0 54px;border-radius:17px;
+    display:grid;place-items:center;font-size:25px;
+  }
+  .dad .avatar { background:#e9f1ff; }
+  .mom .avatar { background:#f8eafa; }
+  .details { flex:1;min-width:0; }
+  .name { display:block;font-size:17px;font-weight:700;letter-spacing:-.2px; }
+  .hint { display:block;font-size:12px;color:var(--muted);margin-top:4px; }
+  .arrow {
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    color:#858b99;background:#f3f4f7;font-size:20px;
+  }
+  .footer { text-align:center;color:#9a9eaa;font-size:11px;margin:21px 0 2px; }
+  @media (prefers-reduced-motion:reduce) { .contact { transition:none; } }
 </style>
 </head>
-
 <body>
-<main class="container">
-
-<header>
-  <h1>
-    <span>Hud</span>
-    <span>Anaqi</span>
-  </h1>
-  <p class="subtitle">Choose who you'd like to contact</p>
-  <div class="divider"></div>
-</header>
-
-<p class="section-title">GET IN TOUCH</p>
-
-<nav class="contacts">
-
-<a class="contact" href="https://wa.me/60176960708">
-  <span class="avatar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-      <circle cx="12" cy="8" r="3.5"/>
-      <path d="M5 20c.6-3.6 3-5.5 7-5.5s6.4 1.9 7 5.5"/>
-    </svg>
-  </span>
-  <span class="details">
-    <span class="name">Papa</span>
-    <span class="hint">Chat on WhatsApp</span>
-  </span>
-  <span class="arrow">›</span>
-</a>
-
-<a class="contact" href="https://wa.me/601111221016">
-  <span class="avatar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-      <circle cx="12" cy="8" r="3.5"/>
-      <path d="M5 20c.6-3.6 3-5.5 7-5.5s6.4 1.9 7 5.5"/>
-    </svg>
-  </span>
-  <span class="details">
-    <span class="name">Mama</span>
-    <span class="hint">Chat on WhatsApp</span>
-  </span>
-  <span class="arrow">›</span>
-</a>
-
-</nav>
-
-<footer>MADE WITH LOVE</footer>
-
-</main>
+  <main class="wrap">
+    <section class="panel" aria-label="Parents contact options">
+      <header class="top">
+        <div class="symbol" aria-hidden="true">👨‍👩‍👦</div>
+        <h1>Parents Contact</h1>
+        <p class="sub">Who would you like to contact?</p>
+      </header>
+      <nav class="choices">
+        <a class="contact dad" href="https://wa.me/60176960708" aria-label="Chat with Dad on WhatsApp">
+          <span class="avatar" aria-hidden="true">👨🏻</span>
+          <span class="details"><span class="name">Dad</span><span class="hint">Chat on WhatsApp</span></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="contact mom" href="https://wa.me/601111221016" aria-label="Chat with Mom on WhatsApp">
+          <span class="avatar" aria-hidden="true">👩🏻</span>
+          <span class="details"><span class="name">Mom</span><span class="hint">Chat on WhatsApp</span></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </nav>
+      <p class="footer">Tap a contact to connect</p>
+    </section>
+  </main>
 </body>
 </html>
